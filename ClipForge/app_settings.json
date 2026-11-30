@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "first_run_done": false,
+  "last_project": "pd8abf83b",
+  "last_section": "clips",
+  "general": {
+    "language": "Русский",
+    "theme": "Raycast + Carmine",
+    "autosave": true,
+    "autosave_seconds": 20,
+    "notifications": true,
+    "startup": "home",
+    "open_last_project": true
+  },
+  "performance": {
+    "use_gpu": true,
+    "cpu_limit": 0,
+    "vram_limit_mb": 0,
+    "ram_limit_mb": 0,
+    "parallel_jobs": 3,
+    "sequential_models": true,
+    "preview_scale": 0.6
+  },
+  "folders": {
+    "projects": "C:\\ClipForge_TikTok\\projects",
+    "sources": "",
+    "clips": "",
+    "models": "C:\\ClipForge_TikTok\\aifortt",
+    "temp": "C:\\ClipForge_TikTok\\temp"
+  },
+  "export": {
+    "format": "mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "quality": "Высокое",
+    "codec": "libx264",
+    "folder": "C:\\Users\\andre\\Videos\\ClipForge_Exports"
+  },
+  "interface": {
+    "scale": 100,
+    "show_sidebar": true,
+    "animations": true,
+    "timeline_follow": true
+  },
+  "vision": {
+    "backend": "heuristics",
+    "endpoint": "http://127.0.0.1:1234/v1",
+    "model": "",
+    "interval": 2.0
+  },
+  "models": {
+    "asr": "medium",
+    "pc_tier": "strong",
+    "vision": "",
+    "profiles": "",
+    "install_dir": "C:\\ClipForge_TikTok\\aifortt"
+  },
+  "video": {
+    "webcam_position": "bottom"
+  }
+}

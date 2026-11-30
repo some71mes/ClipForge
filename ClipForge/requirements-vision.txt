@@ -1,0 +1,7 @@
+# Optional local Vision inference. Install in the ClipForge virtual environment:
+# .venv\\Scripts\\python.exe -m pip install -r requirements-vision.txt
+torch>=2.4
+transformers>=4.49
+accelerate>=1.2
+safetensors>=0.4
+Pillow>=10.0

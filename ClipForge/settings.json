@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "language": "Русский",
+  "model": "small",
+  "max_clips": 10,
+  "aggressiveness": "Баланс",
+  "subtitle_style": "TikTok",
+  "webcam": true,
+  "bottom_mode": "fill",
+  "manual_layout": false,
+  "main_zoom": 1.75,
+  "main_dx": 0.0,
+  "main_dy": 0.0,
+  "cam_zoom": 1.0,
+  "cam_dx": 0.0,
+  "cam_dy": 0.0,
+  "use_gpu": true,
+  "analyze_audio": true,
+  "banner_path": "C:/ClipForge_TikTok/banner/RubUP-Gifts-green-screen-sound.mp4",
+  "output_dir": "C:\\Users\\andre\\Videos\\ClipForge_Output"
+}

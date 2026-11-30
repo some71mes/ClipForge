@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "videos": {
+    "19ad2955e256f5cf58b2ee7c": {
+      "path": "C:\\Users\\andre\\Downloads\\liz.mp4",
+      "file_size": 1020241518,
+      "duration": 1467.083,
+      "width": 1920,
+      "height": 1080,
+      "frame_time": 228.3,
+      "regions": [
+        [
+          0.75347,
+          0.33539,
+          0.24653,
+          0.24897
+        ],
+        [
+          0.17014,
+          0.65638,
+          0.29051,
+          0.33539
+        ]
+      ],
+      "updated": "2026-11-27 17:07:32"
+    },
+    "06e1d5ddeca66932c02a68b8": {
+      "path": "C:\\Users\\andre\\Downloads\\serega.mp4",
+      "file_size": 1455270193,
+      "duration": 2053.341,
+      "width": 1920,
+      "height": 1080,
+      "frame_time": 15.8,
+      "regions": [
+        [
+          0.79398,
+          0.46708,
+          0.2037,
+          0.23251
+        ]
+      ],
+      "updated": "2026-11-27 17:25:05"
+    },
+    "44ebcef1471056c675d66a16": {
+      "path": "C:\\Users\\andre\\Downloads\\serega.mp4",
+      "file_size": 787240487,
+      "duration": 1098.815,
+      "width": 1920,
+      "height": 1080,
+      "frame_time": 16.9,
+      "regions": [
+        [
+          0.79398,
+          0.46708,
+          0.20602,
+          0.23457
+        ]
+      ],
+      "updated": "2026-11-28 10:15:07"
+    },
+    "bcfabf3094cce75320a51b27": {
+      "path": "C:\\Users\\andre\\Downloads\\serega.mp4",
+      "file_size": 1203415733,
+      "duration": 1742.472,
+      "width": 1920,
+      "height": 1080,
+      "frame_time": 16.1,
+      "regions": [
+        [
+          0.79398,
+          0.46914,
+          0.20486,
+          0.2284
+        ]
+      ],
+      "updated": "2026-11-29 15:26:11"
+    },
+    "b2856c05cafd81d2ed3ff719": {
+      "path": "C:\\Users\\andre\\Downloads\\serega.mp4",
+      "file_size": 851401753,
+      "duration": 1272.616,
+      "width": 1920,
+      "height": 1080,
+      "frame_time": 9.0,
+      "regions": [
+        [
+          0.79282,
+          0.46502,
+          0.20718,
+          0.23251
+        ]
+      ],
+      "updated": "2026-11-29 21:56:12"
+    },
+    "c0841d30c4755b891176a58b": {
+      "path": "C:\\Users\\andre\\Downloads\\serega.mp4",
+      "file_size": 520651203,
+      "duration": 1151.083,
+      "width": 1920,
+      "height": 1080,
+      "frame_time": 78.0,
+      "regions": [
+        [
+          0.6956,
+          0.79218,
+          0.15625,
+          0.2037
+        ]
+      ],
+      "updated": "2026-11-29 22:40:46"
+    },
+    "0519f57c4f0557dfc24fe98f": {
+      "path": "C:\\Users\\andre\\Downloads\\serega.mp4",
+      "file_size": 658391906,
+      "duration": 1789.98,
+      "width": 1280,
+      "height": 720,
+      "frame_time": 228.9,
+      "regions": [
+        [
+          0.79398,
+          0.48148,
+          0.20486,
+          0.22634
+        ]
+      ],
+      "enabled": true,
+      "updated": "2026-11-30 12:45:28"
+    },
+    "f5d7aa092eff745bc69503aa": {
+      "path": "C:\\Users\\andre\\Downloads\\serega.mp4",
+      "file_size": 1198266029,
+      "duration": 2809.452,
+      "width": 1280,
+      "height": 720,
+      "frame_time": 17.3,
+      "regions": [
+        [
+          0.79514,
+          0.46708,
+          0.20486,
+          0.2284
+        ]
+      ],
+      "enabled": true,
+      "updated": "2026-11-30 13:05:20"
+    }
+  }
+}

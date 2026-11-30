@@ -1,0 +1,17 @@
+PySide6>=6.7
+faster-whisper==1.2.1
+# PyAV 19 removed metadata_errors, which faster-whisper 1.2.1 still passes to av.open().
+# Keep PyAV below 19 until a released faster-whisper version supports PyAV 19+.
+av>=11,<19
+huggingface-hub>=0.23.0
+opencv-python>=4.9
+numpy>=1.26
+
+# Audio-energy analysis uses the FFmpeg command-line tool plus NumPy, so no
+# extra Python package (librosa, torchaudio, etc.) is downloaded.
+#
+# Optional NVIDIA GPU acceleration uses the CTranslate2 runtime bundled with
+# faster-whisper. It additionally requires a current NVIDIA driver and the
+# CUDA 12 runtime libraries (cuBLAS + cuDNN 9) available on PATH. These are
+# system/runtime components, not Python packages, and are intentionally not
+# installed by install.bat. ClipForge automatically falls back to CPU int8.
